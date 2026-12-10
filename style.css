@@ -26,12 +26,21 @@ body {
 h1, h2, h3, h4 {
   color: var(--accent);
   font-family: var(--heading-font);
+  Border-style:solid;
+  Background-color: pink;
+  Padding: 4px;
 }
 
 h1 {
   font-size: 40px;
+  Border-style: solid;
+  Background-color: white;
+  
 }
 
+p {
+  
+} 
 
 
 a {
